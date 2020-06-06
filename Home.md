@@ -1,4 +1,4 @@
-
+![logo](https://github.com/AndresM2/Kryssing/blob/master/logogood.png)
 
 # Kryssing Wiki
 
