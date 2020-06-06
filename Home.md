@@ -1,4 +1,4 @@
-![Logo](https://drive.google.com/drive/u/0/folders/1dSPWOT_aLdkxvLYPJN06olvoI7bvqyLR)
+
 
 # Kryssing Wiki
 
