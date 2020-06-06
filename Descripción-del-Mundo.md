@@ -13,3 +13,18 @@ Los colores principales serán los azules claros, turquesa y obviamente el blanc
 Como referentes tomamos juegos que destacan más por su apartado artístico que por su jugabilidad.
 
  Los juegos son los siguientes: 
+
+### Journey
+![journey](https://github.com/AndresM2/Kryssing/blob/master/Referencias/journey.jpg)
+
+### Abzû
+![abzu](https://github.com/AndresM2/Kryssing/blob/master/Referencias/abzu.jpg)
+
+### Inner Space
+![inner](https://github.com/AndresM2/Kryssing/blob/master/Referencias/inner.jpg)
+
+### Rime
+![rime](https://github.com/AndresM2/Kryssing/blob/master/Referencias/rime.jpg)
+
+### WindBound
+![wind](https://github.com/AndresM2/Kryssing/blob/master/Referencias/windbound.jpg)
